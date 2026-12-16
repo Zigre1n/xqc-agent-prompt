@@ -1,6 +1,6 @@
 ---
 name: xqc-agent-prompt
-description: Coordinate parallel agents and verify their combined work when the user asks for xqc agent prompt, mega cook, or overcooked mode.
+description: Coordinate parallel agents and verify their combined work when the user asks for xqc agent prompt, xqc promt, xqc prompt, mega cook, or overcooked mode.
 ---
 
 # xqc agent prompt
