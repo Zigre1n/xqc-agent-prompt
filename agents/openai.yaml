@@ -1,0 +1,3 @@
+interface:
+  display_name: "xqc agent prompt"
+  short_description: "Coordinate parallel agents and verify the result"
